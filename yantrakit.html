@@ -21,7 +21,10 @@ p,li{color:var(--muted)}
 .wrap{max-width:1080px;margin:auto;padding:0 22px}
 section{padding:72px 0}
 nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding-block:18px}
-nav strong{font:700 1.3rem var(--head);margin-right:auto}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;color:inherit;text-decoration:none}
+.nav-logo{width:48px;height:48px;object-fit:cover;object-position:center 36%;border-radius:50%;background:#fff}
+nav strong{font:700 1.3rem var(--head)}
+.hero-logo{width:min(100%,380px);height:auto;justify-self:center;border-radius:16px;background:#fff}
 a{color:var(--brand)}
 nav a{color:var(--ink);text-decoration:none;font-weight:600}
 .btn{display:inline-block;background:var(--accent);color:#102a43;font-weight:600;padding:13px 24px;border-radius:8px;text-decoration:none}
@@ -35,26 +38,47 @@ svg{max-width:100%;height:auto}
 .areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin-top:14px}
 .areas li{border:1px solid var(--line);border-radius:30px;padding:5px 16px;background:var(--card)}
 .dark{background:var(--deep)}
-.dark h2,.dark h3,.dark p{color:#fff}
+.dark > .wrap > h2,.dark > .wrap > p,.dark .split h3,.dark .split p{color:#fff}
+.dark .split .meta{color:var(--accent)}
+.dark .split a{color:#ffe3a3}
 .path{list-style:none;padding:0;margin-top:34px;display:grid;gap:26px;border-left:3px solid var(--accent)}
 .path li{padding-left:28px;position:relative;color:#fff}
 .path li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--accent)}
 .path p{color:#d3e0f0}
 .primary{border-top:5px solid var(--accent)}
 .card ul{padding-left:18px}
+.meta{font-weight:600;color:var(--brand);margin-bottom:8px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;margin-top:28px}
+.split.reverse{grid-template-columns:.95fr 1.05fr}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px}
+.zoom img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.photo-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.photo-card .zoom img{height:220px;object-fit:cover;border:0;border-radius:0}
+.photo-card .body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.photo-card .body a{margin-top:auto}
+dialog{border:0;padding:0;margin:auto;background:transparent;width:min(980px,94vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(8,22,38,.86)}
+dialog img{width:100%;height:auto;border-radius:12px;display:block}
+dialog form{display:flex;justify-content:flex-end;margin-bottom:8px}
+dialog button{background:transparent;color:#fff;border:0;font:600 1rem var(--body);cursor:pointer}
 .close{text-align:center}
 .close p{max-width:40em;margin:14px auto 28px;font-size:1.1rem}
 footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
-@media (max-width:760px){.hero{grid-template-columns:1fr}section{padding:52px 0}}
+@media (max-width:760px){.hero,.split,.split.reverse{grid-template-columns:1fr}section{padding:52px 0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
+<body id="top">
 <header>
 <nav class="wrap" aria-label="Main">
-  <strong>Yantra_Kit</strong>
+  <a class="brand" href="#top">
+    <img class="nav-logo" src="Yantra_kit%20logo.jpeg" alt="">
+    <strong>Yantra_Kit</strong>
+  </a>
   <a href="#work">What we do</a>
-  <a href="#recognition">Recognition</a>
+  <a href="#ministry">Ministry award</a>
+  <a href="#ideabank">IdeaBank</a>
+  <a href="#training">STEAM training</a>
   <a href="#reach">Reach</a>
 </nav>
 <div class="wrap hero">
@@ -63,19 +87,7 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
     <p>Yantra_Kit is a STEAM education venture creating hands-on kits and learning experiences that connect classroom theory with real practice.</p>
     <a class="btn" href="https://yantrakit.free.nf">Explore Yantra_Kit</a>
   </div>
-  <svg viewBox="0 0 360 300" role="img" aria-label="Illustration of a robot, gear, circuit and science flask">
-    <path d="M30 250H110V190H150M330 60H280V110H245" fill="none" stroke="var(--brand)" stroke-width="4"/>
-    <g fill="var(--accent)"><circle cx="30" cy="250" r="9"/><circle cx="330" cy="60" r="9"/></g>
-    <circle cx="80" cy="80" r="34" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="13 8.8"/>
-    <circle cx="80" cy="80" r="27" fill="none" stroke="var(--accent)" stroke-width="10"/>
-    <path d="M190 95V65" stroke="var(--brand)" stroke-width="6"/><circle cx="190" cy="58" r="10" fill="var(--accent)"/>
-    <rect x="135" y="95" width="110" height="82" rx="18" fill="var(--brand)"/>
-    <g fill="var(--card)"><circle cx="167" cy="130" r="13"/><circle cx="213" cy="130" r="13"/><rect x="164" y="154" width="52" height="7" rx="3"/></g>
-    <rect x="150" y="185" width="80" height="65" rx="10" fill="var(--brand)"/>
-    <g fill="var(--ink)"><circle cx="165" cy="262" r="14"/><circle cx="215" cy="262" r="14"/></g>
-    <path d="M283 170h30m-23 0v35l-30 55q-4 12 9 12h58q13 0 9-12l-30-55v-35" fill="none" stroke="var(--ink)" stroke-width="5"/>
-    <path d="M275 240h46l11 22h-68z" fill="var(--accent)"/>
-  </svg>
+  <img class="hero-logo" src="Yantra_kit%20logo.jpeg" alt="Yantra kit logo: a gear with orange, red and green mechanical parts">
 </div>
 </header>
 <main>
@@ -97,15 +109,112 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
     <ul class="areas"><li>Mechanics</li><li>Electronics</li><li>Physics</li><li>Energy</li><li>Biology</li><li>Chemistry</li></ul>
   </div>
 </section>
-<section id="recognition" class="dark">
+<section id="ministry">
   <div class="wrap">
-    <h2>Recognition and entrepreneurial development</h2>
-    <p>Milestones that have shaped our venture.</p>
-    <ul class="path">
-      <li><h3>🏆 First Prize, STEAM Materials Competition (2080/81)</h3><p>Recognized by the Ministry of Education, Science and Technology for an innovative STEAM educational concept.</p></li>
-      <li><h3>🥉 Third Prize, IdeaBank</h3><p>Recognition for our business proposal.</p></li>
-      <li><h3>🚀 Nabil SSE Programme, 6th Cohort</h3><p>Selected for the programme, where mentorship and entrepreneurial guidance helped us refine and develop the Yantra_Kit concept.</p></li>
-    </ul>
+    <h2>Ministry award</h2>
+    <p>National recognition for the hands-on STEAM materials that shaped Yantra_Kit.</p>
+    <div class="split">
+      <div>
+        <p class="meta">June 2024 · First prize (national)</p>
+        <h3>STEAM materials design competition (2080/81)</h3>
+        <p>Awarded by the Ministry of Education, Science and Technology, Government of Nepal, for the design and construction of innovative STEAM materials. The exhibition and competition were held at B.P. Koirala Memorial Planetarium, Observatory and Science Museum, Kirtipur, and were observed by the Minister and senior ministry officials.</p>
+        <a href="https://www.facebook.com/share/p/1EDSrMeHaX/" target="_blank" rel="noopener">View verification</a>
+      </div>
+      <button class="zoom" type="button" data-full="steam_award.jpeg">
+        <img src="steam_award.jpeg" alt="Tushar Dhakal receiving the first-prize certificate at the Ministry STEAM materials competition">
+      </button>
+    </div>
+  </div>
+</section>
+<section id="ideabank" class="dark">
+  <div class="wrap">
+    <h2>IdeaBank</h2>
+    <p>A regional pitch that recognised the engineering idea behind the venture.</p>
+    <div class="split reverse">
+      <button class="zoom" type="button" data-full="ideapitch.png">
+        <img src="ideapitch.png" alt="Presenting at the IdeaBank contest and receiving third prize">
+      </button>
+      <div>
+        <p class="meta">November 2024 · Third position</p>
+        <h3>IdeaBank contest</h3>
+        <p>Third prize from Akhil Student Union, Kavre, for an innovative idea on engineering conceptualization and presentation. The pitch set out the business proposal that became Yantra_Kit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="nabil">
+  <div class="wrap">
+    <h2>Nabil SSE programme</h2>
+    <p class="meta">2026 — current · 6th cohort</p>
+    <p>Selected for the Nabil School of Social Entrepreneurship. Mentorship there covers social entrepreneurship, business model development and venture design, and has helped refine the Yantra_Kit concept.</p>
+  </div>
+</section>
+<section id="training" class="dark">
+  <div class="wrap">
+    <h2>STEAM training</h2>
+    <p>School workshops and facilitation that put the same hands-on approach into classrooms.</p>
+    <div class="grid">
+      <article class="card photo-card">
+        <button class="zoom" type="button" data-full="steam3.png">
+          <img src="steam3.png" alt="STEAM workshop at Sunwal Lotus English School">
+        </button>
+        <div class="body">
+          <p class="meta">2023 – 2024 · Trainer</p>
+          <h3>Sunwal Lotus E.S. School</h3>
+          <p>Sunwal, Nawalparasi. Educational outreach to promote technical literacy and a passion for innovation among school students.</p>
+          <a href="https://www.facebook.com/share/v/1TVjL7WMPk/" target="_blank" rel="noopener">View session</a>
+        </div>
+      </article>
+      <article class="card photo-card">
+        <button class="zoom" type="button" data-full="steam2.jpg">
+          <img src="steam2.jpg" alt="STEAM training session at Shree Daduwa Bhawani Shankar Secondary School">
+        </button>
+        <div class="body">
+          <p class="meta">2024 · Trainer</p>
+          <h3>Shree Daduwa Bhawani Shankar Secondary School</h3>
+          <p>Chautara Sangachokgadhi, Sindhupalchok. Practical engineering challenges that connect classroom theory with real application.</p>
+          <a href="https://www.linkedin.com/posts/tushar-d-1114ab2b8_conducted-training-sessions-on-steam-education-activity-7204136976550154240-95o0" target="_blank" rel="noopener">View post</a>
+        </div>
+      </article>
+      <article class="card photo-card">
+        <button class="zoom" type="button" data-full="steam1.jpg">
+          <img src="steam1.jpg" alt="STEAM workshop at Shree Shreekhandapur School">
+        </button>
+        <div class="body">
+          <p class="meta">2024 · Facilitator</p>
+          <h3>Shree Shreekhandapur School</h3>
+          <p>Dhulikhel, Kavre. Hands-on sessions with interactive mechanical and robotics demonstrations for students.</p>
+          <a href="https://www.facebook.com/KURC2014/posts/pfbid021nQ4s7yeM2shqXBLNm5aWFgXXVMpJRhpCTHWXTKBTZoGMQom7p6UnYaRSJEvVx1el" target="_blank" rel="noopener">View post</a>
+        </div>
+      </article>
+      <article class="card photo-card">
+        <button class="zoom" type="button" data-full="voluntary.jpg">
+          <img src="voluntary.jpg" alt="Basic electronics workshop at Shree Chakra Jyoti Secondary School">
+        </button>
+        <div class="body">
+          <p class="meta">3 March 2024 · Facilitator</p>
+          <h3>Basic electronics workshop</h3>
+          <p>Shree Chakra Jyoti Secondary School, Bhaisepati, Banepa. Facilitator for KURC’s Tech for Community campaign, connecting ideas with people and technology.</p>
+          <a href="https://www.facebook.com/share/p/1C1SDXkWQn/" target="_blank" rel="noopener">View post</a>
+        </div>
+      </article>
+      <article class="card photo-card">
+        <button class="zoom" type="button" data-full="aidtoeducation.jpeg">
+          <img src="aidtoeducation.jpeg" alt="Aid to Education training at Shivapuri Secondary School">
+        </button>
+        <div class="body">
+          <p class="meta">2023 · Organizer and trainer</p>
+          <h3>Aid to Education</h3>
+          <p>Shivapuri Secondary School. An Aviyantaa × USC and Kathmandu Metropolitan City initiative to support learning in the community.</p>
+          <a href="aid-to-education.html">Read the summary</a>
+        </div>
+      </article>
+      <article class="card">
+        <p class="meta">14 days · Facilitator</p>
+        <h3>Astronova Foundation HRIC</h3>
+        <p>STEAM facilitation in educational robotics, astronomy and technology programmes, built to grow students’ interest in innovation.</p>
+      </article>
+    </div>
   </div>
 </section>
 <section id="reach">
@@ -127,5 +236,20 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
 </section>
 </main>
 <footer>Yantra_Kit · Hands-on STEAM education</footer>
+<dialog id="zoom">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="">
+</dialog>
+<script>
+document.querySelectorAll(".zoom").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var dialog = document.getElementById("zoom");
+    var img = dialog.querySelector("img");
+    img.src = btn.getAttribute("data-full");
+    img.alt = btn.querySelector("img").alt;
+    dialog.showModal();
+  });
+});
+</script>
 </body>
 </html>
