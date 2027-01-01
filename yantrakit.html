@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yantra_Kit | Hands-on STEAM education</title>
+<meta name="description" content="Yantra_Kit designs hands-on STEAM learning kits, robotics workshops and teacher training in Nepal.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Brand tokens: change these to match the main site */
+:root{color-scheme:light dark;--bg:#f5f8fc;--card:#fff;--ink:#102a43;--muted:#486581;--brand:#1257c9;--accent:#ffb020;--line:#d5e0ee;--deep:#0b2447;--head:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#081626;--card:#0f223a;--ink:#edf4fc;--muted:#a9bdd3;--brand:#73a9ff;--line:#23405f;--deep:#102f59}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+h1{font-size:clamp(2.2rem,5.5vw,3.8rem)}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:.6rem}
+h3{font-size:1.2rem;margin-bottom:.4rem}
+p,li{color:var(--muted)}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+section{padding:72px 0}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding-block:18px}
+nav strong{font:700 1.3rem var(--head);margin-right:auto}
+a{color:var(--brand)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--accent);color:#102a43;font-weight:600;padding:13px 24px;border-radius:8px;text-decoration:none}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;padding-block:48px 72px}
+.hero p{font-size:1.15rem;margin:18px 0 28px;max-width:34em}
+svg{max-width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.icon{font-size:2rem;margin-bottom:10px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin-top:14px}
+.areas li{border:1px solid var(--line);border-radius:30px;padding:5px 16px;background:var(--card)}
+.dark{background:var(--deep)}
+.dark h2,.dark h3,.dark p{color:#fff}
+.path{list-style:none;padding:0;margin-top:34px;display:grid;gap:26px;border-left:3px solid var(--accent)}
+.path li{padding-left:28px;position:relative;color:#fff}
+.path li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--accent)}
+.path p{color:#d3e0f0}
+.primary{border-top:5px solid var(--accent)}
+.card ul{padding-left:18px}
+.close{text-align:center}
+.close p{max-width:40em;margin:14px auto 28px;font-size:1.1rem}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
+@media (max-width:760px){.hero{grid-template-columns:1fr}section{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap" aria-label="Main">
+  <strong>Yantra_Kit</strong>
+  <a href="#work">What we do</a>
+  <a href="#recognition">Recognition</a>
+  <a href="#reach">Reach</a>
+</nav>
+<div class="wrap hero">
+  <div>
+    <h1>Learning that students can build, test and understand</h1>
+    <p>Yantra_Kit is a STEAM education venture creating hands-on kits and learning experiences that connect classroom theory with real practice.</p>
+    <a class="btn" href="https://yantrakit.free.nf">Explore Yantra_Kit</a>
+  </div>
+  <svg viewBox="0 0 360 300" role="img" aria-label="Illustration of a robot, gear, circuit and science flask">
+    <path d="M30 250H110V190H150M330 60H280V110H245" fill="none" stroke="var(--brand)" stroke-width="4"/>
+    <g fill="var(--accent)"><circle cx="30" cy="250" r="9"/><circle cx="330" cy="60" r="9"/></g>
+    <circle cx="80" cy="80" r="34" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="13 8.8"/>
+    <circle cx="80" cy="80" r="27" fill="none" stroke="var(--accent)" stroke-width="10"/>
+    <path d="M190 95V65" stroke="var(--brand)" stroke-width="6"/><circle cx="190" cy="58" r="10" fill="var(--accent)"/>
+    <rect x="135" y="95" width="110" height="82" rx="18" fill="var(--brand)"/>
+    <g fill="var(--card)"><circle cx="167" cy="130" r="13"/><circle cx="213" cy="130" r="13"/><rect x="164" y="154" width="52" height="7" rx="3"/></g>
+    <rect x="150" y="185" width="80" height="65" rx="10" fill="var(--brand)"/>
+    <g fill="var(--ink)"><circle cx="165" cy="262" r="14"/><circle cx="215" cy="262" r="14"/></g>
+    <path d="M283 170h30m-23 0v35l-30 55q-4 12 9 12h58q13 0 9-12l-30-55v-35" fill="none" stroke="var(--ink)" stroke-width="5"/>
+    <path d="M275 240h46l11 22h-68z" fill="var(--accent)"/>
+  </svg>
+</div>
+</header>
+<main>
+<section>
+  <div class="wrap">
+    <h2>From theory to practice</h2>
+    <p>Our mission is to bridge the gap between classroom theory and practical application through engineering activities, experimentation and creative problem-solving. Our approach is aligned with the curriculum of Nepal's Curriculum Development Centre (CDC), and also introduces students to emerging technologies and advanced engineering concepts.</p>
+  </div>
+</section>
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <div class="grid">
+      <article class="card"><div class="icon" aria-hidden="true">🧪</div><h3>STEAM learning kits</h3><p>Hands-on kits that help students grasp fundamental scientific and engineering concepts.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🤖</div><h3>Advanced learning pathways</h3><p>Opportunities to explore robotics, automation, computer-aided design (CAD), fabrication and renewable energy.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">👩‍🏫</div><h3>Educational services</h3><p>Practical learning sessions, robotics workshops, and Training of Trainers (ToT) programmes for teachers and students.</p></article>
+    </div>
+    <h3 style="margin-top:38px">Foundational learning areas</h3>
+    <ul class="areas"><li>Mechanics</li><li>Electronics</li><li>Physics</li><li>Energy</li><li>Biology</li><li>Chemistry</li></ul>
+  </div>
+</section>
+<section id="recognition" class="dark">
+  <div class="wrap">
+    <h2>Recognition and entrepreneurial development</h2>
+    <p>Milestones that have shaped our venture.</p>
+    <ul class="path">
+      <li><h3>🏆 First Prize, STEAM Materials Competition (2080/81)</h3><p>Recognized by the Ministry of Education, Science and Technology for an innovative STEAM educational concept.</p></li>
+      <li><h3>🥉 Third Prize, IdeaBank</h3><p>Recognition for our business proposal.</p></li>
+      <li><h3>🚀 Nabil SSE Programme, 6th Cohort</h3><p>Selected for the programme, where mentorship and entrepreneurial guidance helped us refine and develop the Yantra_Kit concept.</p></li>
+    </ul>
+  </div>
+</section>
+<section id="reach">
+  <div class="wrap">
+    <h2>How we reach learners</h2>
+    <p>We aim to make hands-on education more accessible to students and schools.</p>
+    <div class="grid">
+      <article class="card primary"><h3>For schools and institutions</h3><p>Our primary channel: direct sales of educational STEAM kits to schools and educational institutions.</p></article>
+      <article class="card"><h3>For families and educators</h3><ul><li>DIY and robotics kits for parents and students</li><li>Robotics learning sessions and workshops</li><li>Teacher training and ToT programmes</li></ul></article>
+    </div>
+  </div>
+</section>
+<section class="close" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Transforming practical STEAM education</h2>
+    <p>Yantra_Kit is an emerging educational venture with a clear mission: to turn classroom concepts into hands-on understanding. Backed by award recognition and entrepreneurial mentorship, we are working towards a future where more students learn by building and experimenting.</p>
+    <a class="btn" href="https://yantrakit.free.nf">Explore Yantra_Kit</a>
+  </div>
+</section>
+</main>
+<footer>Yantra_Kit · Hands-on STEAM education</footer>
+</body>
+</html>
